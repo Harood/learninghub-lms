@@ -86,7 +86,3 @@ server/       Express, Mongoose, JWT, bcrypt
     models/
     routes/
 ```
-
-## Evidence for submission
-
-Run the app and capture your own screenshots of the course catalog, course detail, student and instructor dashboards, a protected-route redirect, the API health response, and an enrollment request/response using Postman or another API client. Include those screenshots and your deployment URL in the course PDF report after you deploy the app. Do not include `.env` or real credentials in screenshots or your repository.
